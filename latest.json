@@ -1,0 +1,17 @@
+{
+  "version": "1.2.10",
+  "notes": "Updates no longer depend on the home router: the in-game updater, the Download page and every release now come from a public GitHub host, with the home server kept as a backup. The updater follows download redirects. Android keeps the same signing key as 1.2.9. If you are on 1.2.9 you may need to download this one manually once from https://dawgtd.vercel.app/download.html (1.2.9 only checks the home server, which is unreachable from outside).",
+  "published": "2026-12-02T23:55:19Z",
+  "platforms": {
+    "windows": {
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.10/DawgTD-v1.2.10-windows.zip",
+      "sha256": "a087729312e471d2d260e72e03a3e634023594d63e397448e0b1762fcdc5be36",
+      "size": 116510951
+    },
+    "android": {
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.10/DawgTD-v1.2.10.apk",
+      "sha256": "ad14990fa4b9c12cd6626701ee32384394b8753bec8cb8052d5ba9fcf8ce8b3c",
+      "size": 108728136
+    }
+  }
+}
