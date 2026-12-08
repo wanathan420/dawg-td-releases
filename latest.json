@@ -1,17 +1,17 @@
 {
-  "version": "1.2.10",
-  "notes": "Updates no longer depend on the home router: the in-game updater, the Download page and every release now come from a public GitHub host, with the home server kept as a backup. The updater follows download redirects. Android keeps the same signing key as 1.2.9. If you are on 1.2.9 you may need to download this one manually once from https://dawgtd.vercel.app/download.html (1.2.9 only checks the home server, which is unreachable from outside).",
-  "published": "2026-12-02T23:55:19Z",
+  "version": "1.2.11",
+  "notes": "Polish update. Leaks are unmissable (heart pulse, red edge flash, real lives lost). Every boss gets the big boss bar and an entrance shake. Clearing a wave shows the gold earned. Menus and buttons click, and victory/defeat sounds no longer stack. Santos and Lucie nameplates never overlap. Next-wave preview fixed, tap +N on phones for the full lineup. Tower info no longer repeats stats, selected tower shows labelled rows, bigger tray names, parchment dropdowns, darker win/lose backdrop, banners queue and fit. Pick a Yard keeps Start pinned on phones, Closet shows a scroll hint, lighter effects on Android. Same Android signing key as 1.2.9 and 1.2.10.",
+  "published": "2026-12-08T14:43:43Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.10/DawgTD-v1.2.10-windows.zip",
-      "sha256": "a087729312e471d2d260e72e03a3e634023594d63e397448e0b1762fcdc5be36",
-      "size": 116510951
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.11/DawgTD-v1.2.11-windows.zip",
+      "sha256": "a34f9f3e29833fde8bd6ef948f27533161bafe4e7a6ca6a0d8d78e10113885a7",
+      "size": 116560552
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.10/DawgTD-v1.2.10.apk",
-      "sha256": "ad14990fa4b9c12cd6626701ee32384394b8753bec8cb8052d5ba9fcf8ce8b3c",
-      "size": 108728136
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.11/DawgTD-v1.2.11.apk",
+      "sha256": "b896badd54923701f877566bdb2c28dad64fad38787c5e4d006cd5e4fb295dd9",
+      "size": 108756808
     }
   }
 }
