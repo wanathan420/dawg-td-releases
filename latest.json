@@ -1,17 +1,17 @@
 {
-  "version": "1.2.11",
-  "notes": "Polish update. Leaks are unmissable (heart pulse, red edge flash, real lives lost). Every boss gets the big boss bar and an entrance shake. Clearing a wave shows the gold earned. Menus and buttons click, and victory/defeat sounds no longer stack. Santos and Lucie nameplates never overlap. Next-wave preview fixed, tap +N on phones for the full lineup. Tower info no longer repeats stats, selected tower shows labelled rows, bigger tray names, parchment dropdowns, darker win/lose backdrop, banners queue and fit. Pick a Yard keeps Start pinned on phones, Closet shows a scroll hint, lighter effects on Android. Same Android signing key as 1.2.9 and 1.2.10.",
-  "published": "2026-12-08T14:43:43Z",
+  "version": "1.2.12",
+  "notes": "HUD tidy-up and crow fix. The three tower cards are gone from the bottom bar: tap or click a yard pad to build. Next Wave now sits right next to the dog cards on every screen, and the element bar is centred on phones (lowest row) and as close to centre as fits on wide screens. Phones and the unfolded Fold get a cleaner top-right corner (Bones and Rank on one row, Tower Damage folded into a small chip). The Zoomies pill only shows while Lucie's aura actually speeds up a tower. Pack Walk emote tiles are bigger and brighter. Crows no longer fly backwards or spin in when they spawn, and three more critters (nature boss, earth and darkness minions) no longer walk sideways. Not yet tested on a real phone. Same Android signing key as 1.2.11.",
+  "published": "2026-12-09T16:46:21Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.11/DawgTD-v1.2.11-windows.zip",
-      "sha256": "a34f9f3e29833fde8bd6ef948f27533161bafe4e7a6ca6a0d8d78e10113885a7",
-      "size": 116560552
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.12/DawgTD-v1.2.12-windows.zip",
+      "sha256": "471e308709169d10d7d709127acd520c435303958e8fc12c0090b00a836f85c3",
+      "size": 116572614
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.11/DawgTD-v1.2.11.apk",
-      "sha256": "b896badd54923701f877566bdb2c28dad64fad38787c5e4d006cd5e4fb295dd9",
-      "size": 108756808
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.12/DawgTD-v1.2.12.apk",
+      "sha256": "71bad0c0e2ed733e9745f48423dfd5682d318b5971baa543a323b171b6dfbcb2",
+      "size": 108765236
     }
   }
 }
