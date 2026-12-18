@@ -1,17 +1,17 @@
 {
-  "version": "1.2.14",
-  "notes": "Turning or unfolding a Fold (or any phone) no longer leaves the bottom bar stuck in the stacked look; the BUILD menu and end card follow the screen; new Credits screen (Options > Credits) with all licences.",
-  "published": "2026-12-13T23:49:32Z",
+  "version": "1.2.15",
+  "notes": "Dawg TD v1.2.15 (Google Play readiness):\n- Google Play Android App Bundle (AAB, target Android 16, 16 KB pages, Play In-App Updates with Play Store fallback, no install-unknown-apps permission). Website APK, Windows and Linux keep the in-game updater.\n- Account deletion inside the Account screen (with confirm step and server cleanup) plus a public delete-account page on dawgtd.vercel.app.\n- Privacy Policy link in Options and Credits, updated privacy policy, and community rules page.\n- Cloud save for campaign progress and unlocks, colour-blind element symbols, keyboard and controller menu navigation, Danish and Hungarian languages (machine-translated, needs native review), Android quit confirmation, feedback and sanitized game log export, clearer offline messages, and report-name support link.\n- Note: Password reset email delivery needs a mail relay configured on the server; Google Play in-app review prompt needs a Play Review plugin wired once on Play.",
+  "published": "2026-12-18T16:15:05Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.14/DawgTD-v1.2.14-windows.zip",
-      "sha256": "3c5ef1db6f62f3fa4b9ffe3aeee381ed48976425ee38677f9c92c56b605b5f76",
-      "size": 116620859
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.15/DawgTD-v1.2.15-windows.zip",
+      "sha256": "7f402846f6c42d0d5dbe4ad65f1844b9530c72334af571d4b087b76ba83bb3ae",
+      "size": 116905448
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.14/DawgTD-v1.2.14.apk",
-      "sha256": "3c2167b5aa56ec471189c4e4fdd366a1ffef3586e0e40296b4cd177f7836b24a",
-      "size": 108807182
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.15/DawgTD-v1.2.15.apk",
+      "sha256": "078f0f42841ca854249dae94646a857b055a787e15cb1a81ed662b1f460ba9f0",
+      "size": 106699660
     }
   }
 }
