@@ -1,17 +1,22 @@
 {
-  "version": "1.2.15",
-  "notes": "Dawg TD v1.2.15 (Google Play readiness):\n- Google Play Android App Bundle (AAB, target Android 16, 16 KB pages, Play In-App Updates with Play Store fallback, no install-unknown-apps permission). Website APK, Windows and Linux keep the in-game updater.\n- Account deletion inside the Account screen (with confirm step and server cleanup) plus a public delete-account page on dawgtd.vercel.app.\n- Privacy Policy link in Options and Credits, updated privacy policy, and community rules page.\n- Cloud save for campaign progress and unlocks, colour-blind element symbols, keyboard and controller menu navigation, Danish and Hungarian languages (machine-translated, needs native review), Android quit confirmation, feedback and sanitized game log export, clearer offline messages, and report-name support link.\n- Note: Password reset email delivery needs a mail relay configured on the server; Google Play in-app review prompt needs a Play Review plugin wired once on Play.",
-  "published": "2026-12-18T16:15:05Z",
+  "version": "1.2.16",
+  "notes": "Dawg TD v1.2.16 (Combat feel, UI upgrades, full translations & Play review):\n- Floating damage numbers with 5% / 1.5x crits, colour-coded element weaknesses, burst merging and an Options toggle.\n- Pooled element-coloured hit and death particles (capped for phones, respects Reduce Motion), toggleable 45-70 ms hitstop, and light Android vibration.\n- Clear First/Last/Strong/Weak/Lock tower targeting picker with mode badges and remembered preference.\n- Next-wave preview card (enemies, element, modifier, boss warning) with Send Early gold bonus.\n- Before-and-after upgrade stat previews with larger range ring preview and 48 px mobile touch buttons; one-row bottom HUD with sideways element scroll.\n- Full Danish and Hungarian translations (797 keys including in-game HUD, tooltips, bosses and tutorial) with missing-key test coverage.\n- Bundled MIT-licensed Play In-App Review plugin (godot-inapp-review v5.2) in the Play AAB only, triggered after yard clear (max once per 14 days).\n- Sound variations (2-3 variants for shots, hits, deaths, builds and barks), separate Music / SFX / UI volume sliders, and per-sound voice cap.\n- Linux tar.gz added to latest.json and dawgtd.vercel.app alongside a live What's new section and updated AI-art note.",
+  "published": "2026-12-22T22:04:04Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.15/DawgTD-v1.2.15-windows.zip",
-      "sha256": "7f402846f6c42d0d5dbe4ad65f1844b9530c72334af571d4b087b76ba83bb3ae",
-      "size": 116905448
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16-windows.zip",
+      "sha256": "16d67538b1c9b2e33692851e8328839e37823a38f2628eb3dd75e4dedeb30f4e",
+      "size": 117021744
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.15/DawgTD-v1.2.15.apk",
-      "sha256": "078f0f42841ca854249dae94646a857b055a787e15cb1a81ed662b1f460ba9f0",
-      "size": 106699660
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16.apk",
+      "sha256": "f3076c680b55f3b721a2b45352a0e868df59bf2e6fc49f17180eea35f3728d29",
+      "size": 106824007
+    },
+    "linux": {
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16-linux.tar.gz",
+      "sha256": "e078e845dc033d5a4d1f98c0f86d590151b31cd3edf9862fcc003213622985d6",
+      "size": 107391028
     }
   }
 }
