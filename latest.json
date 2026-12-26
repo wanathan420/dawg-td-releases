@@ -1,22 +1,22 @@
 {
-  "version": "1.2.16",
-  "notes": "Dawg TD v1.2.16 (Combat feel, UI upgrades, full translations & Play review):\n- Floating damage numbers with 5% / 1.5x crits, colour-coded element weaknesses, burst merging and an Options toggle.\n- Pooled element-coloured hit and death particles (capped for phones, respects Reduce Motion), toggleable 45-70 ms hitstop, and light Android vibration.\n- Clear First/Last/Strong/Weak/Lock tower targeting picker with mode badges and remembered preference.\n- Next-wave preview card (enemies, element, modifier, boss warning) with Send Early gold bonus.\n- Before-and-after upgrade stat previews with larger range ring preview and 48 px mobile touch buttons; one-row bottom HUD with sideways element scroll.\n- Full Danish and Hungarian translations (797 keys including in-game HUD, tooltips, bosses and tutorial) with missing-key test coverage.\n- Bundled MIT-licensed Play In-App Review plugin (godot-inapp-review v5.2) in the Play AAB only, triggered after yard clear (max once per 14 days).\n- Sound variations (2-3 variants for shots, hits, deaths, builds and barks), separate Music / SFX / UI volume sliders, and per-sound voice cap.\n- Linux tar.gz added to latest.json and dawgtd.vercel.app alongside a live What's new section and updated AI-art note.",
-  "published": "2026-12-22T22:04:04Z",
+  "version": "1.2.17",
+  "notes": "Dawg TD v1.2.17 (3D model rebuilds, upgraded 2D art, full audio overhaul & yard atmosphere):\n- 35 freshly rebuilt 3D Blender models with sidecars: trees, bushes, snow bushes, fences, tulips, gnomes, lamp posts, ice blocks, enemies (lava blob, lava warrior, fire guardian, doom lord), towers (nature, lawn roller, lure), projectiles, and cosmetics (hats, collars, gear).\n- Upgraded 2D skies, hero avatars, UI icons, and FX sprites.\n- Audio overhaul: 16 extended music loops, leveled defeat sting, 171 reworked SFX, and 33 enemy death cries.\n- Upgraded yard atmosphere, combat VFX, cleaner one-row bottom HUD, updated translations, and menu-backdrop clearance polish.\n- Version 1.2.17 (Android versionCode 37, Windows 1.2.17.0, Linux tar.gz).",
+  "published": "2026-12-26T04:51:37Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16-windows.zip",
-      "sha256": "16d67538b1c9b2e33692851e8328839e37823a38f2628eb3dd75e4dedeb30f4e",
-      "size": 117021744
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17-windows.zip",
+      "sha256": "3f3dffaa69411f37230cf1d4f8fa5fd17794dc8517c7aa3e793ed8a06c589dca",
+      "size": 137438114
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16.apk",
-      "sha256": "f3076c680b55f3b721a2b45352a0e868df59bf2e6fc49f17180eea35f3728d29",
-      "size": 106824007
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17.apk",
+      "sha256": "6439d1726d1027bd0492f02f4592f1490868aad7410d974978b50ddf5a23f847",
+      "size": 127902012
     },
     "linux": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.16/DawgTD-v1.2.16-linux.tar.gz",
-      "sha256": "e078e845dc033d5a4d1f98c0f86d590151b31cd3edf9862fcc003213622985d6",
-      "size": 107391028
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17-linux.tar.gz",
+      "sha256": "19d7e2de3ae7eb9398fc14932743a74fdcba829543e0020cf5210bed52519710",
+      "size": 127789902
     }
   }
 }
