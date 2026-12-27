@@ -1,22 +1,22 @@
 {
-  "version": "1.2.18",
-  "notes": "Dawg TD v1.2.18 (12 graphics upgrades):\n- Albedo maps: tileable ground textures for grass, dirt, concrete, snow and night turf, plus painted textures for 8 flat-color props (barrel, crate, hydrant, mailbox, recycle bin, sled, street lamp, wagon).\n- Normal mapping: shader bump normals on the ground and normal maps on bark, stone, build pads and the lane.\n- Roughness/wetness: glossy sky reflections on puddles, pond edges, the damp lane center, snow crust and ice.\n- GPU instancing: dense per-yard ground cover (grass tufts, clover, ferns, pebbles, reeds/snow clumps) with tiered density.\n- Ambient occlusion: soft contact-shadow blobs under trees, bushes, props, pads, towers and critters (SSAO stays off).\n- Shadow mapping: shadows fitted to the yard, tuned per tier, longer golden-hour tree shadows.\n- Atmospheric scattering: per-yard sky gradient, horizon glow, sun angle and fog tint.\n- Subsurface scattering: backlit foliage shader so leaves glow where the sun shines through.\n- Volumetric-style fog: low ground mist and drifting mist cards near the yard edges.\n- God rays: soft sunbeam cards, off on Low.\n- Particle spray: footstep spray for heavy enemies and bosses plus splash-hit dust.\n- Filmic tone mapping kept, with mild per-yard contrast/saturation polish.\n- Version 1.2.18 (Android versionCode 38, Windows 1.2.18.0, Linux tar.gz).",
-  "published": "2026-12-27T17:32:53Z",
+  "version": "1.2.19",
+  "notes": "Dawg TD v1.2.19 (Dawg420 soundtrack, flat gear rings, RGB Dog House marquee):\n- 12-track Dawg420 soundtrack (OGG Vorbis, ~128 kbps): Hold the Line (Nu-Metal Remix) loops on the main menu; matches shuffle through all 12 tracks with no immediate repeats; boss waves keep the boss themes and crossfade back to the playlist afterwards.\n- Main menu music bar: mute toggle, volume slider (synced with Settings), current track name and Next Track. Pause screen: current track name and Next Track.\n- Gear rings fixed: creep coat rings and the tower Haste / Pure Marrow rings now lie flat on the ground instead of standing up as hoops.\n- New scrolling RGB \"DOG HOUSE\" arcade LED marquee on the doghouse roof ridge, kept clear of the top-right HUD panels and hero nameplates.\n- Version 1.2.19 (Android versionCode 39, Windows 1.2.19.0, Linux tar.gz).",
+  "published": "2026-12-27T23:42:27Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18-windows.zip",
-      "sha256": "df010d34298af265d5cefa98ccfb28752f43260161a837ddda53428f5af6ad3c",
-      "size": 141855097
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.19/DawgTD-v1.2.19-windows.zip",
+      "sha256": "bcaeac76e1e4bca6e454d6e4b7cff7a5436e4fc1c237a3768d93799853ec8489",
+      "size": 177723530
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18.apk",
-      "sha256": "df3aea5faf9e614e820d4d4a3ac2472f3ba580202e996205118b731ef78c4b47",
-      "size": 133764238
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.19/DawgTD-v1.2.19.apk",
+      "sha256": "7842011a4caf9f3d3e9f8ebf0798122b5cd107d4b7d6d29c47c9f9b886099fda",
+      "size": 169681454
     },
     "linux": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18-linux.tar.gz",
-      "sha256": "6d716effaa3be906fd918d2dd1203f079a8fc9e24c5fff193d5f6d85329ce39e",
-      "size": 132210472
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.19/DawgTD-v1.2.19-linux.tar.gz",
+      "sha256": "9b8c59b9c9aa5d2901e3fb01fe8311c75b27694b4737e5393c1be56f64bb24d5",
+      "size": 168063028
     }
   }
 }
