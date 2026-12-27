@@ -1,22 +1,22 @@
 {
-  "version": "1.2.17",
-  "notes": "Dawg TD v1.2.17 (3D model rebuilds, upgraded 2D art, full audio overhaul & yard atmosphere):\n- 35 freshly rebuilt 3D Blender models with sidecars: trees, bushes, snow bushes, fences, tulips, gnomes, lamp posts, ice blocks, enemies (lava blob, lava warrior, fire guardian, doom lord), towers (nature, lawn roller, lure), projectiles, and cosmetics (hats, collars, gear).\n- Upgraded 2D skies, hero avatars, UI icons, and FX sprites.\n- Audio overhaul: 16 extended music loops, leveled defeat sting, 171 reworked SFX, and 33 enemy death cries.\n- Upgraded yard atmosphere, combat VFX, cleaner one-row bottom HUD, updated translations, and menu-backdrop clearance polish.\n- Version 1.2.17 (Android versionCode 37, Windows 1.2.17.0, Linux tar.gz).",
-  "published": "2026-12-26T04:51:37Z",
+  "version": "1.2.18",
+  "notes": "Dawg TD v1.2.18 (12 graphics upgrades):\n- Albedo maps: tileable ground textures for grass, dirt, concrete, snow and night turf, plus painted textures for 8 flat-color props (barrel, crate, hydrant, mailbox, recycle bin, sled, street lamp, wagon).\n- Normal mapping: shader bump normals on the ground and normal maps on bark, stone, build pads and the lane.\n- Roughness/wetness: glossy sky reflections on puddles, pond edges, the damp lane center, snow crust and ice.\n- GPU instancing: dense per-yard ground cover (grass tufts, clover, ferns, pebbles, reeds/snow clumps) with tiered density.\n- Ambient occlusion: soft contact-shadow blobs under trees, bushes, props, pads, towers and critters (SSAO stays off).\n- Shadow mapping: shadows fitted to the yard, tuned per tier, longer golden-hour tree shadows.\n- Atmospheric scattering: per-yard sky gradient, horizon glow, sun angle and fog tint.\n- Subsurface scattering: backlit foliage shader so leaves glow where the sun shines through.\n- Volumetric-style fog: low ground mist and drifting mist cards near the yard edges.\n- God rays: soft sunbeam cards, off on Low.\n- Particle spray: footstep spray for heavy enemies and bosses plus splash-hit dust.\n- Filmic tone mapping kept, with mild per-yard contrast/saturation polish.\n- Version 1.2.18 (Android versionCode 38, Windows 1.2.18.0, Linux tar.gz).",
+  "published": "2026-12-27T17:32:53Z",
   "platforms": {
     "windows": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17-windows.zip",
-      "sha256": "3f3dffaa69411f37230cf1d4f8fa5fd17794dc8517c7aa3e793ed8a06c589dca",
-      "size": 137438114
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18-windows.zip",
+      "sha256": "df010d34298af265d5cefa98ccfb28752f43260161a837ddda53428f5af6ad3c",
+      "size": 141855097
     },
     "android": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17.apk",
-      "sha256": "6439d1726d1027bd0492f02f4592f1490868aad7410d974978b50ddf5a23f847",
-      "size": 127902012
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18.apk",
+      "sha256": "df3aea5faf9e614e820d4d4a3ac2472f3ba580202e996205118b731ef78c4b47",
+      "size": 133764238
     },
     "linux": {
-      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.17/DawgTD-v1.2.17-linux.tar.gz",
-      "sha256": "19d7e2de3ae7eb9398fc14932743a74fdcba829543e0020cf5210bed52519710",
-      "size": 127789902
+      "url": "https://github.com/wanathan420/dawg-td-releases/releases/download/v1.2.18/DawgTD-v1.2.18-linux.tar.gz",
+      "sha256": "6d716effaa3be906fd918d2dd1203f079a8fc9e24c5fff193d5f6d85329ce39e",
+      "size": 132210472
     }
   }
 }
